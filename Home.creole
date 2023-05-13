@@ -4,7 +4,7 @@ GİTHUB İLE R ENTEGRASYONU
 
 * R İLE GİTHUB'IN BAĞLANMASI
 # Github'da hesap açıyoruz.
-# Git'i bilgisayarımıza kuruyoruz.
+# Git'i bilgisayarımıza kuruyoruz.(https://git-scm.com/downloads sitesinden indirebiliriz.)
 #  RStudio'u açıp usethis paketini yüklüyoruz. use_git_config(user.name="githubdaki ismimiz", use.email="githubdaki emailimiz") kodunu giriyoruz. Bu işlemle kendimizi tanıtıyoruz.
 #  RStudioda TOOLS-GLOBAL OPTİONS-GİT de indirdiğimiz git'in git.exe uzantılı dosyasını browser yapıyoruz.
 #  Github'a geliyoruz ve sol taraftaki yeni depo düğmesine tıklayarak yeni bir havuz açıyoruz. Burada bizim projelerimiz depolanacak.
@@ -30,12 +30,13 @@ Ayrıca R'da yeni işlemler yaptığımızda ctrl+s diyip kayıt ediyoruz. Bu i�
 
 Değişiklik yaptığımızda Git-Dosyayı seç- Commit - Push işlemlerini yaparız.
 
+Ben github ile R entegrasyonuna örnek olması için "Affordable Housing by Town 2011-2022" adındaki veri setini kısa bir şekilde analiz ettim. Bu analizi github a bağlayarak burada yazılanları uygulayalım. 
 
 
 
-
-
-
+KAYNAKLAR
+https://www.kaggle.com/datasets/utkarshx27/affordable-housing-by-town-2011-2022
+https://coderspace.io/blog/github-nedir-ne-ise-yarar/#:~:text=Github%2C%20d%C3%BCnyan%C4%B1n%20en%20b%C3%BCy%C3%BCk%20geli%C5%9Ftirici,i%C3%A7in%20bir%20sosyal%20a%C4%9F%20platformudur.
 
 
 
