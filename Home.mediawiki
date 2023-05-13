@@ -4,12 +4,12 @@ GİTHUB İLE R ENTEGRASYONU
 Github, dünyanın en büyük geliştirici topluluklarından birisi olup, git versiyon kontrol sistemini kullanarak yazılım geliştirme projeleri için web tabanlı bir bulut depolama servisidir. Ayrıca, Github yazılım geliştiricileri için bir sosyal ağ platformudur.
 
 *R İLE GİTHUB'IN BAĞLANMASI
-(1) * (1) 1-Github'da hesap açıyoruz.
-(2) 2-Git'i bilgisayarımıza kuruyoruz.
- (3) 3- RStudio'u açıp usethis paketini yüklüyoruz. use_git_config(user.name="githubdaki ismimiz", use.email="githubdaki emailimiz") kodunu giriyoruz. Bu işlemle kendimizi tanıtıyoruz.
-(4) 4- RStudioda TOOLS-GLOBAL OPTİONS-GİT de indirdiğimiz git'in git.exe uzantılı dosyasını browser yapıyoruz.
-(5) 5- Github'a geliyoruz ve sol taraftaki yeni depo düğmesine tıklayarak yeni bir havuz açıyoruz. Burada bizim projelerimiz depolanacak.
-(6) 6- RStudio'da FİLE-NEW PROJECT- VERSİON CONTROL- GİT 'e girip karşımıza çıkan URL kısmına açtığımız havuzun HTTP'deki URL'sini ve proje ismini giriyoruz.
+1-Github'da hesap açıyoruz.
+2-Git'i bilgisayarımıza kuruyoruz.
+3- RStudio'u açıp usethis paketini yüklüyoruz. use_git_config(user.name="githubdaki ismimiz", use.email="githubdaki emailimiz") kodunu giriyoruz. Bu işlemle kendimizi tanıtıyoruz.
+4- RStudioda TOOLS-GLOBAL OPTİONS-GİT de indirdiğimiz git'in git.exe uzantılı dosyasını browser yapıyoruz.
+5- Github'a geliyoruz ve sol taraftaki yeni depo düğmesine tıklayarak yeni bir havuz açıyoruz. Burada bizim projelerimiz depolanacak.
+6- RStudio'da FİLE-NEW PROJECT- VERSİON CONTROL- GİT 'e girip karşımıza çıkan URL kısmına açtığımız havuzun HTTP'deki URL'sini ve proje ismini giriyoruz.
 
 Bu adımlardan sonra R ile GİTHUB'ı birbirine bağlamış oluyoruz.
 
