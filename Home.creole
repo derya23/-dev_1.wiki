@@ -34,9 +34,9 @@ Ben github ile R entegrasyonuna örnek olması için "Affordable Housing by Town
 
 
 
-KAYNAKLAR
-https://www.kaggle.com/datasets/utkarshx27/affordable-housing-by-town-2011-2022
-https://coderspace.io/blog/github-nedir-ne-ise-yarar/#:~:text=Github%2C%20d%C3%BCnyan%C4%B1n%20en%20b%C3%BCy%C3%BCk%20geli%C5%9Ftirici,i%C3%A7in%20bir%20sosyal%20a%C4%9F%20platformudur.
+* KAYNAKLAR
+# https://www.kaggle.com/datasets/utkarshx27/affordable-housing-by-town-2011-2022
+# https://coderspace.io/blog/github-nedir-ne-ise-yarar/#:~:text=Github%2C%20d%C3%BCnyan%C4%B1n%20en%20b%C3%BCy%C3%BCk%20geli%C5%9Ftirici,i%C3%A7in%20bir%20sosyal%20a%C4%9F%20platformudur.
 
 
 
