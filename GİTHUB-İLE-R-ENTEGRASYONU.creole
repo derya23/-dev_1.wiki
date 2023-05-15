@@ -1,4 +1,4 @@
-GİTHUB İLE R ENTEGRASYONU
+
 
 * Github, dünyanın en büyük geliştirici topluluklarından birisi olup, git versiyon kontrol sistemini kullanarak yazılım geliştirme projeleri için web tabanlı bir bulut depolama servisidir. Ayrıca, Github yazılım geliştiricileri için bir sosyal ağ platformudur.
 
