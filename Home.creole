@@ -23,7 +23,7 @@ Ayrıca R'da yeni işlemler yaptığımızda ctrl+s diyip kayıt ediyoruz. Bu i�
 
 
 * GİTHUB'DAKİ PROJEYİ R'A GÖNDERME
-# Github'daki havuza ekleme yapmak içib add file-create new file diyoruz ve dosyayı .R uzantısı ile isim veriyoruz.
+# Github'daki havuza ekleme yapmak için add file-create new file diyoruz ve dosyayı .R uzantısı ile isim veriyoruz.
 #  En alta inerek yeni dosya kaydet diyoruz.
 #  R'a gelip git kısmında pull butonuna tıklıyoruz.
 # Files'da dosya açılıyor.
