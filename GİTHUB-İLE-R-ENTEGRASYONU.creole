@@ -1,6 +1,6 @@
 
 
-* Github, dünyanın en büyük geliştirici topluluklarından birisi olup, git versiyon kontrol sistemini kullanarak yazılım geliştirme projeleri için web tabanlı bir bulut depolama servisidir. Ayrıca, Github yazılım geliştiricileri için bir sosyal ağ platformudur.
+* Github, dünyanın en büyük geliştirici topluluklarından birisi olup, git versiyon kontrol sistemini kullanarak yazılım geliştirme projeleri için web tabanlı bir bulut depolama servisidir. Ayrıca, Github yazılım geliştiricileri için bir sosyal ağ platformudur.(1)
 
 * R İLE GİTHUB'IN BAĞLANMASI
 # Github'da hesap açıyoruz.
@@ -31,7 +31,6 @@ Ayrıca R'da yeni işlemler yaptığımızda ctrl+s diyip kayıt ediyoruz. Bu i�
 Değişiklik yaptığımızda Git-Dosyayı seç- Commit - Push işlemlerini yaparız.
 
 Ben github ile R entegrasyonuna örnek olması için "Affordable Housing by Town 2011-2022" adındaki veri setini kısa bir şekilde analiz ettim. Bu analizi github a bağlayarak burada yazılanları uygulayalım. 
-
 
 
 * KAYNAKLAR
